@@ -1,6 +1,7 @@
 # .gitignore
 
 
+
 ### VS Code ###
 
 .vscode/
@@ -37,3 +38,7 @@ out/
 build/
 
 dist/`
+
+.mvn/
+
+target/
